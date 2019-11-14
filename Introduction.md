@@ -1,0 +1,1 @@
+The tajigafas, is the perfect prop for you to go on a wild night with your friends. While you drink your shots and beers, you will feel like your vision will get darker and darker, until you see nothing and be in pain all the night 
