@@ -1,0 +1,1 @@
+Here we show a picture of our schematics used in the project
