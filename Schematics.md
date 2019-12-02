@@ -1,1 +1,1 @@
-Here we show a picture of our schematics used in the project: 
+Here we show a picture of our schematics used in the project: https://ibb.co/C80SBx0 
