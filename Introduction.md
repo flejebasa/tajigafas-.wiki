@@ -1,1 +1,1 @@
-Project of tajigafas, the prop that will let you know how much alcohol there is on your drink by giving you the experience of what you'll see if you drink it
+Project of tajigafas, the prop that will let you know how how much you drink in a night by giving you the experience of the vision of a drunk person. 
